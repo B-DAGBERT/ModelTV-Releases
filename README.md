@@ -79,9 +79,9 @@ A demo playlist of open-licence Blender films is built in, so you can try ModelT
 
 | Device | Requires | Where to get it |
 |---|---|---|
-| Android phones and tablets | Android 8 or later | Google Play or the APK |
-| Android TV and Google TV | Android 8 or later | Google Play or the APK |
-| Fire TV | Fire OS 7 or later | The APK, with the Downloader app |
+| Android phones and tablets | Android 7.1 or later | Google Play or the APK |
+| Android TV and Google TV | Android 7.1 or later | Google Play or the APK |
+| Fire TV | Fire OS 6 or later | The APK, with the Downloader app |
 | iPhone and iPad | iOS 15 or later | App Store |
 | Apple TV | tvOS 16 or later | App Store |
 
