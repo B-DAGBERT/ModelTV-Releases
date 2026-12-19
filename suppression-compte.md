@@ -18,7 +18,7 @@ Cette page explique comment supprimer votre compte **ModelTV** (applications And
 - Les profils, favoris, historiques et progressions de lecture synchronisés.
 - Les réglages synchronisés : apparence, lecture, affichage des catégories du fournisseur, chaînes favorites, catégories personnelles, chaînes récemment regardées, règles de regroupement des chaînes.
 - Les comptes Trakt associés : leurs jetons d’accès sont révoqués et effacés.
-- Les playlists gardées dans le compte, chiffrées de bout en bout, et la clé du compte chiffrée pour chaque appareil.
+- Les playlists gardées dans le compte, chiffrées, la clé du compte chiffrée pour chaque appareil et pour l’assistance, et les sessions d’assistance.
 - La liste des appareils du compte et les demandes et autorisations d’accès aux playlists.
 - Les sessions d’ajout d’appareil et l’éventuel accès offert à l’adresse du compte.
 
