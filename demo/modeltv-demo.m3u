@@ -1,9 +1,10 @@
 #EXTM3U
 # Playlist de démonstration de ModelTV : uniquement des films libres de la Blender Foundation,
-# lus depuis son serveur officiel (download.blender.org), générique complet inclus.
+# lus depuis son serveur officiel (download.blender.org) ou, pour Big Buck Bunny, depuis Internet Archive
+# (archive.org), générique complet inclus.
 # Démo TV 1 diffuse Tears of Steel, Démo TV 2 Elephants Dream.
 #
-# Sintel (2010), © Blender Foundation, durian.blender.org
+# Big Buck Bunny (2008), © Blender Foundation, peach.blender.org
 #   Licence CC BY 3.0 : https://creativecommons.org/licenses/by/3.0/
 # Tears of Steel (2012), © Blender Foundation, mango.blender.org
 #   Licence CC BY 3.0 : https://creativecommons.org/licenses/by/3.0/
@@ -15,8 +16,8 @@
 https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
 #EXTINF:-1 group-title="Chaînes de démonstration",Démo TV 2
 https://download.blender.org/ED/elephantsdream-1024-h264-st-aac.mov
-#EXTINF:-1 group-title="Films",Sintel (2010)
-https://download.blender.org/demo/movies/Sintel.2010.1080p.mkv
+#EXTINF:-1 group-title="Films",Big Buck Bunny (2008)
+https://archive.org/download/BigBuckBunnyOfficialBlenderFoundationShortFilm720p30fps/Big%20Buck%20Bunny%20Official%20Blender%20Foundation%20Short%20Film%20720p%2030fps.mp4
 #EXTINF:-1 group-title="Films",Tears of Steel (2012)
 https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
 #EXTINF:-1 group-title="Films",Elephants Dream (2006)
